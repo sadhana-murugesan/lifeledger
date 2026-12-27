@@ -1,0 +1,5 @@
+date,title,amount,kind,category,method
+2026-12-01,Sample salary,30000,income,Salary,Bank transfer
+2026-12-03,Sample groceries,1250.50,expense,Food,UPI
+2026-12-03,Sample groceries,1250.50,expense,Food,UPI
+2026-12-05,Sample bad row,abc,expense,Food,Cash
